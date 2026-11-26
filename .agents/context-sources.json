@@ -1,0 +1,55 @@
+{
+  "version": 2,
+  "intake": {
+    "design-system-docs": {
+      "status": "answered",
+      "answer": "Use the official Fluent UI React v9 documentation at https://react.fluentui.dev/ as the primary design-system reference. User approved this source."
+    },
+    "design-system-package": {
+      "status": "answered",
+      "answer": "Use the already installed @fluentui/react-components package at exact version 9.75.2. User approved this package and version."
+    },
+    "design-system-repository": {
+      "status": "answered",
+      "answer": "Use the public microsoft/fluentui repository's current React Components v9 source and documentation, without pinning a commit. User approved current official repository documentation."
+    },
+    "tokens": {
+      "status": "answered",
+      "answer": "Use Fluent UI v9's documented theme and semantic tokens, including the existing webLightTheme setup. Assumption in the approved plan: no separate token package or repository is needed."
+    },
+    "mcp": {
+      "status": "answered",
+      "answer": "Assumption in the approved plan: neither a design-system MCP nor CLI is needed for this pass; use the approved official URL and installed package, and report any evidence gaps."
+    },
+    "product": {
+      "status": "answered",
+      "answer": "Use the user's demo brief in this conversation as the sole product source: a simple public demonstration of design/prototyping trends using Replica and Fluent UI that listeners can try. No separate product document or external product source was supplied; keep other product decisions unresolved."
+    }
+  },
+  "sources": [
+    {
+      "id": "fluent-react-docs",
+      "kind": "public-url",
+      "location": "https://react.fluentui.dev/",
+      "owner": "design-system"
+    },
+    {
+      "id": "fluent-react-components-repository",
+      "kind": "public-url",
+      "location": "https://github.com/microsoft/fluentui/tree/master/packages/react-components/react-components",
+      "owner": "design-system"
+    },
+    {
+      "id": "prototype-package-manifest",
+      "kind": "file",
+      "location": "package.json",
+      "owner": "design-system"
+    },
+    {
+      "id": "prototype-fluent-provider",
+      "kind": "file",
+      "location": "src/main.tsx",
+      "owner": "design-system"
+    }
+  ]
+}

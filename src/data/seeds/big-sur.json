@@ -1,0 +1,26 @@
+[
+  {
+    "id": "mcway-falls",
+    "name": "McWay Falls",
+    "location": "Big Sur, California",
+    "category": "Coast",
+    "description": "A waterfall framed by the rugged Big Sur coastline.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/McWay_Falls_from_PCH_Hwy_1.jpg",
+    "credit": "Vybr8",
+    "source": "https://commons.wikimedia.org/wiki/File:McWay_Falls_from_PCH_Hwy_1.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "licenseName": "CC BY-SA 4.0"
+  },
+  {
+    "id": "bixby-creek-bridge",
+    "name": "Bixby Creek Bridge",
+    "location": "Big Sur, California",
+    "category": "Landmark",
+    "description": "A coastal bridge set against the dramatic California landscape.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/30/Bixby_Creek_Bridge%2C_The_Big_Sur%2C_California.jpg",
+    "credit": "ian mcwilliams",
+    "source": "https://commons.wikimedia.org/wiki/File:Bixby_Creek_Bridge,_The_Big_Sur,_California.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "licenseName": "CC BY 2.0"
+  }
+]

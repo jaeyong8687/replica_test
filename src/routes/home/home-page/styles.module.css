@@ -1,0 +1,246 @@
+.page {
+  min-height: 100vh;
+  background: #e8eee9;
+  color: #172f2a;
+  font-family: var(--fontFamilyBase);
+}
+.shell {
+  max-width: 480px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background: #fbfcf9;
+  padding-bottom: 95px;
+  box-shadow: 0 12px 40px rgb(23 47 42 / 10%);
+}
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px 24px 12px;
+}
+.header button svg,
+.bottomNav svg,
+.favorite svg {
+  width: 22px;
+  height: 22px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  line-height: 1.15;
+}
+.brand small {
+  font-size: 9px;
+  letter-spacing: 0.16em;
+  font-weight: 600;
+}
+.brandMark {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  color: white;
+  background: #275b4b;
+  font-family: Georgia, serif;
+  font-size: 21px;
+  letter-spacing: 0;
+}
+.intro {
+  padding: 30px 24px 23px;
+}
+.greeting {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #476d60;
+}
+.avatar {
+  display: grid;
+  place-items: center;
+  width: 29px;
+  height: 29px;
+  border-radius: 50%;
+  background: #e1ece4;
+}
+.avatar svg {
+  width: 18px;
+  height: 18px;
+}
+.intro h1 {
+  margin: 17px 0 7px;
+  font:
+    400 clamp(36px, 10vw, 48px)/1.08 Georgia,
+    serif;
+  letter-spacing: -0.03em;
+}
+.intro h1 em {
+  color: #5d8a70;
+  font-weight: 400;
+}
+.intro p {
+  margin: 0;
+  color: #52665e;
+  font-size: 15px;
+}
+.searchSection {
+  padding: 0 24px;
+}
+.filterField {
+  margin-top: 16px;
+}
+.results {
+  padding: 26px 24px 0;
+}
+.resultHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 18px;
+}
+.resultHeader h2 {
+  margin: 0 0 4px;
+  font-size: 18px;
+  font-weight: 700;
+}
+.resultHeader p {
+  margin: 0;
+  color: #63766e;
+  font-size: 13px;
+}
+.resultCount {
+  color: #9eafa3;
+  font:
+    26px Georgia,
+    serif;
+}
+.card {
+  padding: 0;
+  gap: 0;
+  overflow: hidden;
+  margin-bottom: 22px;
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 5px 18px rgb(23 47 42 / 8%);
+}
+.media {
+  position: relative;
+  height: 215px;
+  background: #dce8df;
+}
+.card .photo {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+}
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.photoTag {
+  position: absolute;
+  bottom: 14px;
+  left: 14px;
+  padding: 6px 10px;
+  border-radius: 20px;
+  background: #fff;
+  color: #214638;
+  font-size: 11px;
+  font-weight: 700;
+}
+.media .favorite {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  border-radius: 50%;
+  background: white;
+  width: 42px;
+  height: 42px;
+}
+.favorite[aria-pressed="true"] {
+  color: #b94d53;
+}
+.cardBody {
+  padding: 18px;
+}
+.location {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #547361;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 10px;
+  font-weight: 700;
+}
+.location svg {
+  width: 15px;
+  height: 15px;
+}
+.cardBody h3 {
+  margin: 9px 0 7px;
+  font:
+    400 26px Georgia,
+    serif;
+}
+.cardBody p {
+  margin: 0;
+  color: #52665e;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.credit {
+  margin-top: 15px;
+  color: #63766e;
+  font-size: 11px;
+}
+.credit a,
+.footer a {
+  color: #365f4e;
+}
+.empty {
+  padding: 24px;
+  background: #eef4ed;
+  border-radius: 12px;
+}
+.empty h3 {
+  margin-top: 0;
+}
+.footer {
+  padding: 8px 0 20px;
+  color: #63766e;
+  font-size: 12px;
+}
+.bottomNav {
+  position: fixed;
+  z-index: 3;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(100%, 480px);
+  display: flex;
+  justify-content: space-around;
+  padding: 9px 0 max(9px, env(safe-area-inset-bottom));
+  background: #fff;
+  box-shadow: 0 -3px 18px rgb(23 47 42 / 9%);
+}
+.bottomNav button {
+  min-width: 80px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  color: #5b6d64;
+  font-size: 11px;
+}
+.bottomNav .active {
+  color: #b34e53;
+}
